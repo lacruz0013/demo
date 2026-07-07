@@ -1,0 +1,10 @@
+spring.application.name: demo
+sensor:
+  configs:
+    temperature:
+      port: 3344
+      threshold: 35
+
+    humidity:
+      port: 3355
+      threshold: 50
